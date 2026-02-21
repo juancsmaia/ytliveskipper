@@ -26,4 +26,4 @@ Chrome extension that automatically skips **live tracks** on YouTube Music based
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/SEU_USUARIO/youtube-music-skip-live.git
+   git clone https://github.com/USER/youtube-music-skip-live.git

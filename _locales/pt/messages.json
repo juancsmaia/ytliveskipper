@@ -1,0 +1,26 @@
+{
+  "extName": { "message": "YT Music – Pular Ao Vivo" },
+  "extDescription": { "message": "Pula automaticamente músicas ao vivo no YouTube Music." },
+
+  "title": { "message": "YouTube Music" },
+  "subtitle": { "message": "Pular músicas ao vivo" },
+
+  "enabled": { "message": "Ativo" },
+  "mode": { "message": "Modo" },
+  "blacklist": { "message": "Blacklist" },
+  "whitelist": { "message": "Whitelist" },
+
+  "languages": { "message": "Idiomas para detecção" },
+
+  "lang_pt": { "message": "Português" },
+  "lang_en": { "message": "Inglês" },
+  "lang_es": { "message": "Espanhol" },
+  "lang_fr": { "message": "Francês" },
+  "lang_de": { "message": "Alemão" },
+
+  "reset": { "message": "Resetar contador" },
+  "skipped": { "message": "Músicas puladas" },
+  "languages_help": {
+	"message": "Idiomas são usados para identificar títulos da música\n(ex: “Ao Vivo”, “Acústico”).\n\nMarque idiomas que você costuma ouvir."
+  }
+}

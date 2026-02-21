@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- fundo opcional -->
+  <rect width="24" height="24" rx="4" fill="#111"></rect>
+
+  <!-- botão skip -->
+  <polygon points="6,5 12,12 6,19" fill="#ffffff"></polygon>
+  <polygon points="11,5 17,12 11,19" fill="#ffffff"></polygon>
+
+  <!-- indicador LIVE -->
+  <circle cx="18" cy="6" r="2" fill="#ff3b3b"></circle>
+
+  <!-- X pequeno (ignorar) -->
+  <line x1="16.5" y1="9.5" x2="20.5" y2="14.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"></line>
+  <line x1="20.5" y1="9.5" x2="16.5" y2="14.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"></line>
+</svg>

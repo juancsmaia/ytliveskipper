@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1 data-i18n="title"></h1>
+      <span class="subtitle" data-i18n="subtitle"></span>
+    </div>
+
+    <label class="toggle">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <section class="card">
+    <label class="label">
+	  <span data-i18n="languages"></span>
+	    <span class="tooltip">
+		ⓘ
+        <span class="tooltip-text" data-i18n="languages_help"></span>
+      </span>
+	</label>
+
+    <div class="langs">
+      <label><input type="checkbox" data-lang="pt"> <span data-i18n="lang_pt"></span></label>
+      <label><input type="checkbox" data-lang="en"> <span data-i18n="lang_en"></span></label>
+      <label><input type="checkbox" data-lang="es"> <span data-i18n="lang_es"></span></label>
+      <label><input type="checkbox" data-lang="fr"> <span data-i18n="lang_fr"></span></label>
+      <label><input type="checkbox" data-lang="de"> <span data-i18n="lang_de"></span></label>
+    </div>
+  </section>
+
+  <section class="card stats">
+    <span data-i18n="skipped"></span>
+    <strong id="counter">0</strong>
+  </section>
+
+  <section class="card">
+    <button id="resetCounter" class="btn-danger" data-i18n="reset"></button>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

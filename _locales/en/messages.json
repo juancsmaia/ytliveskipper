@@ -1,0 +1,23 @@
+{
+  "extName": { "message": "YT Music – Skip Live Tracks" },
+  "extDescription": { "message": "Automatically skips live tracks on YouTube Music." },
+
+  "title": { "message": "YouTube Music" },
+  "subtitle": { "message": "Skip live tracks" },
+
+  "enabled": { "message": "Enabled" },
+  "mode": { "message": "Mode" },
+  "blacklist": { "message": "Blacklist" },
+  "whitelist": { "message": "Whitelist" },
+
+  "languages": { "message": "Detection languages" },
+
+  "lang_pt": { "message": "Portuguese" },
+  "lang_en": { "message": "English" },
+  "lang_es": { "message": "Spanish" },
+  "lang_fr": { "message": "French" },
+  "lang_de": { "message": "German" },
+
+  "reset": { "message": "Reset counter" },
+  "skipped": { "message": "Skipped tracks" }
+}
